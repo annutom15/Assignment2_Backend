@@ -1,0 +1,27 @@
+/* Project.css */
+
+/* Card design */
+.project-card {
+  background: linear-gradient(145deg, #ecfdf5, #ffffff);
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(16, 185, 129, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 25px rgba(16, 185, 129, 0.25);
+}
+
+/* Typography */
+.project-title {
+  color: #065f46;
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+
+.project-desc {
+  color: #4b5563;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
